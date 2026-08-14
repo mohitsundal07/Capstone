@@ -20,6 +20,30 @@ Setup phase.
 - GitHub
 - Cursor
 
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (LTS recommended)
+- [Git](https://git-scm.com/)
+- A modern web browser
+
+### Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/mohitsundal2006-ship-it/Capstone.git
+   cd Capstone
+   ```
+
+2. Application setup and run instructions will be added as development progresses.
+
+### Development Workflow
+
+- Use [Conventional Commits](https://www.conventionalcommits.org/) for commit messages (e.g., `feat:`, `fix:`, `docs:`).
+- Follow the guidelines in `CLAUDE.md` for AI-assisted development practices.
+
 ## Development Approach
 
 This project follows an AI-assisted development workflow using Cursor for development support and Git for version control.
